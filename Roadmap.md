@@ -1,11 +1,3 @@
-### v 0.1.0
-
-- [x] Single file lambdas
-- [x] Folder based lambdas
-- [x] DynamoDB basic table
-- [x] Linking system
-- [x] API gateway
-
 ### v 0.2.0
 
 - [x] Tests 
@@ -24,7 +16,7 @@
 - [ ] API gateway - CORS
 
 ### v 0.3.0 
-- [ ] Basic CLI 
+- [ ] Stelvio's own **CLI**
 - [ ] Automatic installation of Pulumi
 - [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 
@@ -48,4 +40,16 @@
 - [ ] RDS
 - [ ] VPC
 - [ ] DocumentDB
+- [ ] ECS
 
+---
+
+## Previous versions
+
+### v 0.1.0
+
+- [x] Single file lambdas
+- [x] Folder based lambdas
+- [x] DynamoDB basic table
+- [x] Linking system
+- [x] API gateway
