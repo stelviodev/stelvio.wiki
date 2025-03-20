@@ -25,7 +25,7 @@
 - [ ] SQS/SNS
 - [ ] Cron (CloudWatch Events/EventBridge)
 
-## From here it's quite open and might change according to feedback.
+From here it's quite open and might change according to feedback.
 
 ### v 0.5.0
 - [ ] State file upload to s3
