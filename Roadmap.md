@@ -6,7 +6,7 @@
   - [x] Dynamo
   - [x] API Gateway
 - [x] Lambda dependency management
-- [ ] Lambda layers (IN PROGRESS)
+- [ ] Lambda layers (_IN PROGRESS_)
 - [ ] Lambda - function url 
 
 
