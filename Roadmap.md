@@ -7,7 +7,6 @@
   - [x] API Gateway
 - [x] Lambda dependency management
 - [x] Lambda layers
-- [ ] Lambda - function url (_IN PROGRESS_)
 
 ### v 0.3.0
 
@@ -19,6 +18,7 @@
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
+- [ ] Lambda - function url
 
 ### v 0.5.0 
 - [ ] Stelvio's own **CLI**
