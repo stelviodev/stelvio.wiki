@@ -25,6 +25,7 @@
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
+- [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.7.0 
 
@@ -41,7 +42,6 @@ From here it's quite open and might change according to feedback.
 
 ### v later
 
-- [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] State file upload to s3
 - [ ] Custom domain
 - [ ] Cognito
