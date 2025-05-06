@@ -11,22 +11,20 @@
 ### v 0.3.0
 
 - [ ] Dynamo DB indexes support
-- [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 
-### v 0.4.0
+### v 0.4.0 
+- [ ] Stelvio's own **CLI**
+- [ ] Automatic installation of Pulumi
+- [ ] Lambda - function url
+
+### v 0.5.0 
+- [ ] S3 Buckets
+
+### v 0.6.0
 
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
-- [ ] Lambda - function url
-
-### v 0.5.0 
-- [ ] Stelvio's own **CLI**
-- [ ] Automatic installation of Pulumi
-
-
-### v 0.6.0 
-- [ ] S3 Buckets
 
 ### v 0.7.0 
 
@@ -43,6 +41,7 @@ From here it's quite open and might change according to feedback.
 
 ### v later
 
+- [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] State file upload to s3
 - [ ] Custom domain
 - [ ] Cognito
