@@ -8,20 +8,21 @@
 - [x] Lambda dependency management
 - [x] Lambda layers
 
-### v 0.3.0
+### v 0.3.0 
+- [ ] Stelvio's own **CLI**
+- [ ] Automatic installation of Pulumi (non global, specific version)
+
+### v 0.4.0
 
 - [ ] Dynamo DB indexes support
 
-### v 0.4.0 
-- [ ] Stelvio's own **CLI**
-- [ ] Automatic installation of Pulumi
-- [ ] Lambda - function url
-
 ### v 0.5.0 
+
 - [ ] S3 Buckets
 
 ### v 0.6.0
 
+- [ ] Lambda - function url
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
