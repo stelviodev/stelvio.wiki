@@ -45,7 +45,6 @@ From here it's quite open and might change according to feedback.
 - [ ] DocumentDB
 - [ ] ECS
 
----
 
 ## Previous versions
 
