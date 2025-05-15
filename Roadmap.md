@@ -1,13 +1,3 @@
-### v 0.2.0
-
-- [x] Tests 
-- [x] Add `resources` properties to components so users can get Pulumi resource that Stelvio created
-  - [x] Function
-  - [x] Dynamo
-  - [x] API Gateway
-- [x] Lambda dependency management
-- [x] Lambda layers
-
 ### v 0.3.0 
 - [ ] Stelvio's own **CLI**
 - [ ] Automatic installation of Pulumi (non global, specific version)
@@ -58,6 +48,16 @@ From here it's quite open and might change according to feedback.
 ---
 
 ## Previous versions
+
+### v 0.2.0
+
+- [x] Tests 
+- [x] Add `resources` properties to components so users can get Pulumi resource that Stelvio created
+  - [x] Function
+  - [x] Dynamo
+  - [x] API Gateway
+- [x] Lambda dependency management
+- [x] Lambda layers
 
 ### v 0.1.0
 
