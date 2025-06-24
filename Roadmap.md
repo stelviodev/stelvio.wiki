@@ -1,18 +1,22 @@
 ### v 0.3.0 
+
 - [ ] Stelvio's own **CLI**
+- [ ] Support for environments
 - [ ] Automatic installation of Pulumi (non global, specific version)
 
 ### v 0.4.0
 
+- [ ] Lambda - function url
+- [ ] Custom domain
 - [ ] Dynamo DB indexes support
 
 ### v 0.5.0 
 
 - [ ] S3 Buckets
+- [ ] State file upload to s3
 
 ### v 0.6.0
 
-- [ ] Lambda - function url
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
@@ -27,14 +31,13 @@
 - [ ] SNS
 
 ### v 0.9.0 
+
 - [ ] Cron (CloudWatch Events/EventBridge)
 
 From here it's quite open and might change according to feedback.
 
 ### v later
 
-- [ ] State file upload to s3
-- [ ] Custom domain
 - [ ] Cognito
 - [ ] AppSync
 - [ ] Aurora - serverless postgres/mysql
