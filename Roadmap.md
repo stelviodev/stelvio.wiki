@@ -1,8 +1,8 @@
 ### v 0.3.0 
 
-- [ ] Stelvio's own **CLI**
-- [ ] Support for environments
-- [ ] Automatic installation of Pulumi (non global, specific version)
+- [x] Stelvio's own **CLI**
+- [x] Support for environments
+- [x] Automatic installation of Pulumi (non global, specific version)
 
 ### v 0.4.0
 
