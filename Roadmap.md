@@ -6,7 +6,6 @@
 
 ### v 0.4.0
 
-- [ ] Lambda - function url
 - [ ] Custom domain
 - [ ] Dynamo DB indexes support
 
@@ -20,6 +19,7 @@
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
+- [ ] Lambda - function url
 - [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.7.0 
