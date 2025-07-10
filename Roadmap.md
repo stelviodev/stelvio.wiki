@@ -1,8 +1,4 @@
-### v 0.3.0 
 
-- [x] Stelvio's own **CLI**
-- [x] Support for environments
-- [x] Automatic installation of Pulumi (non global, specific version)
 
 ### v 0.4.0
 
@@ -20,7 +16,7 @@
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
-- [ ] Add a way for users to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.7.0 
 
@@ -50,6 +46,12 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+
+### v 0.3.0 
+
+- [x] Stelvio's own **CLI**
+- [x] Support for environments
+- [x] Automatic installation of Pulumi (non global, specific version)
 
 ### v 0.2.0
 
