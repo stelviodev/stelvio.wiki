@@ -2,7 +2,7 @@
 
 ### v 0.4.0
 
-- [ ] Custom domain
+- [ ] Custom domains from AWS and Cloudflare
 - [ ] Dynamo DB indexes support
 
 ### v 0.5.0 
@@ -33,10 +33,9 @@
 From here it's quite open and might change according to feedback.
 
 ### v later
-
+- [ ] Aurora - serverless postgres/mysql
 - [ ] Cognito
 - [ ] AppSync
-- [ ] Aurora - serverless postgres/mysql
 - [ ] Step functions
 - [ ] Live lambda
 - [ ] VPC
