@@ -30,10 +30,14 @@
 
 - [ ] Cron (CloudWatch Events/EventBridge)
 
+### v 0.10.0
+
+- [ ] Aurora - serverless postgres/mysql
+
 From here it's quite open and might change according to feedback.
 
 ### v later
-- [ ] Aurora - serverless postgres/mysql
+
 - [ ] Cognito
 - [ ] AppSync
 - [ ] Step functions
