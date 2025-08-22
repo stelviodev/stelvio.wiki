@@ -2,37 +2,43 @@
 
 ### v 0.4.0
 
-- [ ] Custom domains from AWS and Cloudflare
+- [x] Custom domains from AWS and Cloudflare (on main)
 - [ ] Dynamo DB indexes support
+- [ ] S3 Buckets
 
 ### v 0.5.0 
 
-- [ ] S3 Buckets
-- [ ] State file upload to s3
+- [ ] S3 based Static website component
+- [ ] Dynamo DB streams
 
-### v 0.6.0
+### v 0.6.0 
+
+- [ ] State file upload to s3
+- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] Integration tests (in addition to existing unit tests)
+- [ ] Live lambda POC
+- [ ] Console POC
+
+### v 0.7.0
 
 - [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
-- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] Cron (using EventBridge)
 
-### v 0.7.0 
+## PROD readiness
 
-- [ ] SQS
 
 ### v 0.8.0 
 
-- [ ] SNS
+- [ ] SQS
+- [ ] Aurora - serverless postgres/mysql
 
 ### v 0.9.0 
 
-- [ ] Cron (CloudWatch Events/EventBridge)
-
-### v 0.10.0
-
-- [ ] Aurora - serverless postgres/mysql
+- [ ] SNS
+- [ ] SES
 
 From here it's quite open and might change according to feedback.
 
@@ -41,7 +47,7 @@ From here it's quite open and might change according to feedback.
 - [ ] Cognito
 - [ ] AppSync
 - [ ] Step functions
-- [ ] Live lambda
+- [ ] Live lambda (ready)
 - [ ] VPC
 - [ ] RDS
 - [ ] DocumentDB
