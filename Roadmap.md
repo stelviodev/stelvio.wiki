@@ -10,6 +10,7 @@
 
 - [ ] S3 based Static website component
 - [ ] Dynamo DB streams
+- [ ] API gateway - settings regional/edge/private
 
 ### v 0.6.0 
 
@@ -21,7 +22,6 @@
 
 ### v 0.7.0
 
-- [ ] API gateway - settings regional/edge/private
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
