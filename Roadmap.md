@@ -3,8 +3,8 @@
 ### v 0.4.0
 
 - [x] Custom domains from AWS and Cloudflare (on main)
-- [ ] Dynamo DB indexes support
-- [ ] S3 Buckets
+- [x] Dynamo DB indexes support
+- [x] S3 Buckets
 
 ### v 0.5.0 
 
