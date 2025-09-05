@@ -50,9 +50,10 @@ From here it's quite open and might change according to feedback.
 
 ### v 0.4.0
 
-- [x] Custom domains from AWS and Cloudflare (on main)
+- [x] Custom domains from AWS and Cloudflare
 - [x] Dynamo DB indexes support
 - [x] S3 Buckets
+
 ### v 0.3.0 
 
 - [x] Stelvio's own **CLI**
