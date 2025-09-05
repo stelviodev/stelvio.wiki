@@ -1,11 +1,3 @@
-
-
-### v 0.4.0
-
-- [x] Custom domains from AWS and Cloudflare (on main)
-- [x] Dynamo DB indexes support
-- [x] S3 Buckets
-
 ### v 0.5.0 
 
 - [ ] S3 based Static website component
@@ -56,6 +48,11 @@ From here it's quite open and might change according to feedback.
 
 ## Previous versions
 
+### v 0.4.0
+
+- [x] Custom domains from AWS and Cloudflare (on main)
+- [x] Dynamo DB indexes support
+- [x] S3 Buckets
 ### v 0.3.0 
 
 - [x] Stelvio's own **CLI**
