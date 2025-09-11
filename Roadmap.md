@@ -2,7 +2,7 @@
 
 - [ ] S3 based Static website component
 - [ ] Dynamo DB streams
-- [ ] API gateway - settings regional/edge/private
+- [x] API gateway - settings regional/edge
 
 ### v 0.6.0 
 
