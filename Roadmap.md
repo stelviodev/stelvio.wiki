@@ -1,6 +1,6 @@
 ### v 0.5.0 
 
-- [ ] S3 based Static website component
+- [x] S3 based Static website component
 - [ ] Dynamo DB streams
 - [x] API gateway - settings for regional/edge and stage name
 
