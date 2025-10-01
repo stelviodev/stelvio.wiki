@@ -1,12 +1,15 @@
 ### v 0.5.0 
 
 - [x] S3 based Static website component
-- [ ] Dynamo DB streams
 - [x] API gateway - settings for regional/edge and stage name
+- [ ] Dynamo DB streams
+- [ ] API gateway - authorizers
+- [ ] API gateway - CORS
+- [ ] Lambda - function url
 
 ### v 0.6.0 
 
-- [ ] State file upload to s3
+- [ ] State file upload to S3
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Live lambda POC
@@ -14,9 +17,6 @@
 
 ### v 0.7.0
 
-- [ ] API gateway - authorizers
-- [ ] API gateway - CORS
-- [ ] Lambda - function url
 - [ ] Cron (using EventBridge)
 
 ## PROD readiness
