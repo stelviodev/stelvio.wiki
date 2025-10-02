@@ -2,7 +2,7 @@
 
 - [x] S3 based Static website component
 - [x] API gateway - settings for regional/edge and stage name
-- [ ] Dynamo DB streams
+- [x] Dynamo DB streams
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
