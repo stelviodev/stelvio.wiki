@@ -6,14 +6,16 @@
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
+- [ ] State file upload to S3
 
 ### v 0.6.0 
 
-- [ ] State file upload to S3
+- [ ] Bedrock
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Live lambda POC
-- [ ] Console POC
+- [ ] Console POC --> 
+
 
 ### v 0.7.0
 
