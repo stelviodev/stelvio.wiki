@@ -6,42 +6,50 @@
 - [ ] API gateway - authorizers
 - [ ] API gateway - CORS
 - [ ] Lambda - function url
-- [ ] State file upload to S3
 
 ### v 0.6.0 
 
-- [ ] Bedrock
+- [ ] Bedrock - optional
+- [ ] SES - optional (80%)
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Live lambda POC
-- [ ] Console POC --> 
-
+- [ ] Console POC
+- [ ] State file upload to S3
 
 ### v 0.7.0
-
+- [ ] SES - optional (20%)
 - [ ] Cron (using EventBridge)
+
+### v 0.8.0
+- [ ] SQS
+- [ ] SNS
+
+### v 0.9.0
+- [ ] Aurora - serverless postgres/mysql
+
 
 ## PROD readiness
 
 
-### v 0.8.0 
-
-- [ ] SQS
-- [ ] Aurora - serverless postgres/mysql
-
-### v 0.9.0 
-
-- [ ] SNS
-- [ ] SES
-
 From here it's quite open and might change according to feedback.
 
-### v later
+### v1.0.0
 
 - [ ] Cognito
 - [ ] AppSync
 - [ ] Step functions
 - [ ] Live lambda (ready)
+- [ ] Secrets Manager / Parameter Store
+
+
+- [ ] Console (ready)
+  - [ ] Push to deploy (incl. Secrets Mgmnt)
+  - [ ] Observability / Monitoring / CloudWatch
+
+
+### v later
+
 - [ ] VPC
 - [ ] RDS
 - [ ] DocumentDB
