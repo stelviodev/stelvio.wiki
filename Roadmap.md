@@ -5,12 +5,11 @@
 - [x] Dynamo DB streams
 - [x] API gateway - authorizers
 - [x] API gateway - CORS
-- [ ] Lambda - function url
 
 ### v 0.6.0 
 
-- [ ] Bedrock - optional
-- [ ] SES - optional (80%)
+- [ ] Lambda - function url
+- [ ] (Cloudfront) Router
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Live lambda POC
@@ -18,8 +17,10 @@
 - [ ] State file upload to S3
 
 ### v 0.7.0
-- [ ] SES - optional (20%)
+
 - [ ] Cron (using EventBridge)
+- [ ] Bedrock - optional
+- [ ] SES - optional (80%)
 
 ### v 0.8.0
 - [ ] SQS
