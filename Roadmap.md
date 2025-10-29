@@ -4,7 +4,7 @@
 - [x] API gateway - settings for regional/edge and stage name
 - [x] Dynamo DB streams
 - [x] API gateway - authorizers
-- [ ] API gateway - CORS
+- [x] API gateway - CORS
 - [ ] Lambda - function url
 
 ### v 0.6.0 
