@@ -1,11 +1,3 @@
-### v 0.5.0 
-
-- [x] S3 based Static website component
-- [x] API gateway - settings for regional/edge and stage name
-- [x] Dynamo DB streams
-- [x] API gateway - authorizers
-- [x] API gateway - CORS
-
 ### v 0.6.0 
 
 - [ ] Lambda - function url
@@ -58,6 +50,13 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+### v 0.5.0 
+
+- [x] S3 based Static website component
+- [x] API gateway - settings for regional/edge and stage name
+- [x] Dynamo DB streams
+- [x] API gateway - authorizers
+- [x] API gateway - CORS
 
 ### v 0.4.0
 
