@@ -1,12 +1,13 @@
 ### v 0.6.0 
 
-- [ ] Lambda - function url
+- [x] Lambda - function url
 - [ ] (Cloudfront) Router
+- [ ] State file upload to S3
+- [ ] Live lambda POC
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 - [ ] Integration tests (in addition to existing unit tests)
-- [ ] Live lambda POC
 - [ ] Console POC
-- [ ] State file upload to S3
+
 
 ### v 0.7.0
 
