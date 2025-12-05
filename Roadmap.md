@@ -4,16 +4,15 @@
 - [ ] (Cloudfront) Router
 - [ ] State file upload to S3
 - [ ] Live lambda POC
-- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
-- [ ] Integration tests (in addition to existing unit tests)
-- [ ] Console POC
-
 
 ### v 0.7.0
 
 - [ ] Cron (using EventBridge)
-- [ ] Bedrock - optional
 - [ ] SES - optional (80%)
+- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] Integration tests (in addition to existing unit tests)
+- [ ] Console POC
+- [ ] Bedrock - optional
 
 ### v 0.8.0
 - [ ] SQS
