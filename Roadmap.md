@@ -1,7 +1,7 @@
 ### v 0.6.0 
 
 - [x] Lambda - function url
-- [ ] (Cloudfront) Router
+- [x] Router (Cloudfront)
 - [ ] State file upload to S3
 - [ ] Live lambda POC
 
