@@ -25,10 +25,6 @@
 - [ ] AppSync
 - [ ] Step functions
 
-## PROD readiness
-
-From here it's quite open and might change according to feedback.
-
 ### v1.0.0
 
 - [ ] Console POC - parallel
@@ -39,6 +35,7 @@ From here it's quite open and might change according to feedback.
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
 
+From here it's quite open and might change according to feedback.
 
 ### v later
 - [ ] Secrets Manager / Parameter Store
