@@ -31,15 +31,16 @@ From here it's quite open and might change according to feedback.
 
 ### v1.0.0
 
-
-### v later
-- [ ] Live lambda (ready) - parallel
-- [ ] TUI
 - [ ] Console POC - parallel
+- [ ] TUI - parallel
+- [ ] Live lambda (ready) - parallel
+- [ ] Bedrock - parallel
 - [ ] Console (ready)
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
-- [ ] Bedrock - parallel
+
+
+### v later
 - [ ] Secrets Manager / Parameter Store
 - [ ] VPC
 - [ ] RDS
