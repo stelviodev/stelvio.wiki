@@ -10,39 +10,37 @@
 - [ ] Cron (using EventBridge)
 - [ ] SES - optional (80%)
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
-- [ ] Integration tests (in addition to existing unit tests)
-- [ ] Console POC
-- [ ] Bedrock - optional
 
 ### v 0.8.0
+
 - [ ] SQS
 - [ ] SNS
 
 ### v 0.9.0
 - [ ] Aurora - serverless postgres/mysql
+- [ ] Integration tests (in addition to existing unit tests)
+- [ ] Cognito
 
+### v 0.10.0
+- [ ] AppSync
+- [ ] Step functions
 
 ## PROD readiness
-
 
 From here it's quite open and might change according to feedback.
 
 ### v1.0.0
 
-- [ ] Cognito
-- [ ] AppSync
-- [ ] Step functions
-- [ ] Live lambda (ready)
-- [ ] Secrets Manager / Parameter Store
 
-
+### v later
+- [ ] Live lambda (ready) - parallel
+- [ ] TUI
+- [ ] Console POC - parallel
 - [ ] Console (ready)
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
-
-
-### v later
-
+- [ ] Bedrock - parallel
+- [ ] Secrets Manager / Parameter Store
 - [ ] VPC
 - [ ] RDS
 - [ ] DocumentDB
