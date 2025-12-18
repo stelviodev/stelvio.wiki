@@ -2,7 +2,7 @@
 
 - [x] Lambda - function url
 - [x] Router (Cloudfront)
-- [ ] State file upload to S3
+- [x] State file upload to S3
 - [ ] Live lambda POC
 
 ### v 0.7.0
@@ -14,7 +14,6 @@
 
 ### v 0.8.0
 
-- [ ] Aurora - serverless postgres/mysql
 - [ ] SQS
 - [ ] SNS
 
@@ -24,7 +23,8 @@
 - [ ] Cognito
 
 ### v 0.10.0
-
+- [ ] VPC
+- [ ] Aurora - serverless postgres/mysql
 - [ ] Step functions
 
 ### v1.0.0
