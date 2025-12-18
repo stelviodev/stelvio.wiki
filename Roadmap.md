@@ -8,21 +8,23 @@
 ### v 0.7.0
 
 - [ ] Cron (using EventBridge)
+- [ ] Make function linkable
 - [ ] SES - optional (80%)
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.8.0
 
+- [ ] Aurora - serverless postgres/mysql
 - [ ] SQS
 - [ ] SNS
 
 ### v 0.9.0
-- [ ] Aurora - serverless postgres/mysql
+- [ ] AppSync
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Cognito
 
 ### v 0.10.0
-- [ ] AppSync
+
 - [ ] Step functions
 
 ### v1.0.0
