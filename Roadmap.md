@@ -30,7 +30,7 @@
 ### v1.0.0
 
 - [ ] Console POC - parallel
-- [ ] TUI - parallel
+- [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Live lambda (ready) - parallel
 - [ ] Bedrock - parallel
 - [ ] Console (ready)
