@@ -9,12 +9,14 @@
 
 - [ ] Cron (using EventBridge)
 - [ ] Make function linkable
-- [ ] SES - optional (80%)
+- [ ] SES
+- [ ] SQS
+- [ ] Improvements to dev mode (size limit)
+- [ ] Improvements for Static Website
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.8.0
 
-- [ ] SQS
 - [ ] SNS
 
 ### v 0.9.0
