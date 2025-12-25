@@ -1,10 +1,3 @@
-### v 0.6.0 
-
-- [x] Lambda - function url
-- [x] Router (Cloudfront)
-- [x] State file upload to S3
-- [x] Live lambda POC
-
 ### v 0.7.0
 
 - [ ] Cron (using EventBridge)
@@ -50,6 +43,14 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+
+### v 0.6.0 
+
+- [x] Lambda - function url
+- [x] Router (Cloudfront)
+- [x] State file upload to S3
+- [x] Live lambda POC
+
 ### v 0.5.0 
 
 - [x] S3 based Static website component
