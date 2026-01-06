@@ -1,29 +1,30 @@
 ### v 0.7.0
 
-- [ ] Cron (using EventBridge)
+- [x] Cron (using EventBridge)
 - [ ] Make function linkable
 - [ ] SES
 - [ ] SQS
 - [ ] Improvements to dev mode (size limit)
 - [ ] Improvements for Static Website
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] SNS
 
 ### v 0.8.0
 
-- [ ] SNS
-
-### v 0.9.0
 - [ ] AppSync
 - [ ] Integration tests (in addition to existing unit tests)
 - [ ] Cognito
 
-### v 0.10.0
-- [ ] VPC
+### v 0.9.0
+
+- [ ] VPC POC
+  - [ ] component 
+  - [ ] update existing components so they can be put to vpc
+  - [ ] bastion and tunnel so we can connect to vpc from local
 - [ ] Aurora - serverless postgres/mysql
+
+### v 0.10.0
 - [ ] Step functions
-
-### v1.0.0
-
 - [ ] Console POC - parallel
 - [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Live lambda (ready) - parallel
@@ -32,14 +33,17 @@
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
 
+### v1.0.0
+- ???
+
 From here it's quite open and might change according to feedback.
 
 ### v later
-- [ ] Secrets Manager / Parameter Store
-- [ ] VPC
 - [ ] RDS
-- [ ] DocumentDB
 - [ ] ECS
+- [ ] Secrets Manager / Parameter Store
+- [ ] DocumentDB? 
+
 
 
 ## Previous versions
