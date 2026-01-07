@@ -1,7 +1,7 @@
 ### v 0.7.0
 
 - [x] Cron (using EventBridge)
-- [ ] SES
+- [x] SES
 - [ ] SQS
 - [ ] SNS
 - [ ] Make function linkable
