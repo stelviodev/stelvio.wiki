@@ -6,7 +6,8 @@
 - [ ] SNS
 - [ ] Make function linkable
 - [ ] Improvements to dev mode (size limit, streaming)
-- [ ] Improvements for `StaticWebsite` and `Router`
+- [ ] Improvements for `StaticWebsite`
+- [ ] Improvements for `Router`
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.8.0
