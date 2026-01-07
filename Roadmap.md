@@ -1,10 +1,10 @@
 ### v 0.7.0
 
 - [x] Cron (using EventBridge)
-- [ ] Make function linkable
 - [ ] SES
 - [ ] SQS
 - [ ] SNS
+- [ ] Make function linkable
 - [ ] Improvements to dev mode (size limit)
 - [ ] Improvements for Static Website
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
