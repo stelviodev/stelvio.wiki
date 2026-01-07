@@ -5,7 +5,7 @@
 - [ ] SQS
 - [ ] SNS
 - [ ] Make function linkable
-- [ ] Improvements to dev mode (size limit)
+- [ ] Improvements to dev mode (size limit, streaming)
 - [ ] Improvements for Static Website
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
