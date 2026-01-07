@@ -30,6 +30,8 @@
 - [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Live lambda (ready) - parallel
 - [ ] Bedrock/Batch - parallel
+- [ ] API Gateway v2 - HTTP API
+- [ ] API Gateway - Websocket API
 - [ ] Console (ready)
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
