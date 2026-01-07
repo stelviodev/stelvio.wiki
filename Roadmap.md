@@ -4,20 +4,20 @@
 - [ ] Make function linkable
 - [ ] SES
 - [ ] SQS
+- [ ] SNS
 - [ ] Improvements to dev mode (size limit)
 - [ ] Improvements for Static Website
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
-- [ ] SNS
 
 ### v 0.8.0
 
 - [ ] AppSync
-- [ ] Integration tests (in addition to existing unit tests)
 - [ ] Cognito
+- [ ] Integration tests (in addition to existing unit tests)
 
 ### v 0.9.0
 
-- [ ] VPC POC
+- [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
@@ -28,7 +28,7 @@
 - [ ] Console POC - parallel
 - [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Live lambda (ready) - parallel
-- [ ] Bedrock - parallel
+- [ ] Bedrock/Batch - parallel
 - [ ] Console (ready)
   - [ ] Push to deploy (incl. Secrets Mgmnt)
   - [ ] Observability / Monitoring / CloudWatch
