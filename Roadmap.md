@@ -4,7 +4,7 @@
 - [x] SES
 - [ ] SQS
 - [ ] SNS
-- [ ] Make function linkable
+- [x] Make function linkable
 - [ ] Improvements to dev mode (size limit, streaming)
 - [ ] Improvements for `StaticWebsite`
 - [ ] Improvements for `Router`
