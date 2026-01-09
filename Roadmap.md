@@ -7,7 +7,7 @@
 - [x] Make function linkable
 - [ ] Improvements to dev mode (size limit, streaming)
 - [ ] Improvements for `StaticWebsite`
-- [ ] Improvements for `Router`
+- [x] Improvements for `Router`
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.8.0
