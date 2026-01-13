@@ -2,7 +2,7 @@
 
 - [x] Cron (using EventBridge)
 - [x] SES
-- [ ] SQS
+- [x] SQS
 - [ ] SNS
 - [x] Make function linkable
 - [ ] Improvements to dev mode (size limit, streaming)
