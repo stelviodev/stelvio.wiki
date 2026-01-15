@@ -3,7 +3,7 @@
 - [x] Cron (using EventBridge)
 - [x] SES
 - [x] SQS
-- [ ] SNS
+- [x] SNS
 - [ ] Bucket notifications
 - [ ] Queue filters
 - [x] Make function linkable
