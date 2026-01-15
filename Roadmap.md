@@ -5,7 +5,7 @@
 - [x] SQS
 - [x] SNS
 - [ ] Bucket notifications
-- [ ] Queue filters
+- [x] Queue filters
 - [x] Make function linkable
 - [ ] Improvements to dev mode (size limit, streaming)
 - [ ] Improvements for `StaticWebsite`
