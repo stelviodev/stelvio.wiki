@@ -7,7 +7,7 @@
 - [ ] Bucket notifications
 - [x] Queue filters
 - [x] Make function linkable
-- [ ] Improvements to dev mode (size limit, streaming)
+- [x] Improvements to dev mode (size limit, streaming)
 - [ ] Improvements for `StaticWebsite`
 - [x] Improvements for `Router`
 - [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
