@@ -4,7 +4,7 @@
 - [x] SES
 - [x] SQS
 - [x] SNS
-- [ ] Bucket notifications
+- [x] Bucket notifications
 - [x] Queue filters
 - [x] Make function linkable
 - [x] Improvements to dev mode (size limit, streaming)
