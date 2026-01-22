@@ -8,9 +8,9 @@
 - [x] Queue filters
 - [x] Make function linkable
 - [x] Improvements to dev mode (size limit, streaming)
-- [ ] Improvements for `StaticWebsite`
 - [x] Improvements for `Router`
-- [ ] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [x] Allow to directly change Pulumi properties that Stelvio doesn’t support
+- [ ] Improvements for `StaticWebsite`
 
 ### v 0.8.0
 
