@@ -10,12 +10,12 @@
 - [x] Improvements to dev mode (size limit, streaming)
 - [x] Improvements for `Router`
 - [x] Allow to directly change Pulumi properties that Stelvio doesn’t support
-- [ ] Improvements for `StaticWebsite`
 
 ### v 0.8.0
 
 - [ ] AppSync
 - [ ] Cognito
+- [ ] Improvements for `StaticWebsite`
 - [ ] Integration tests (in addition to existing unit tests)
 
 ### v 0.9.0
