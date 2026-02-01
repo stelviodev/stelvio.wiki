@@ -1,16 +1,3 @@
-### v 0.7.0
-
-- [x] Cron (using EventBridge)
-- [x] SES
-- [x] SQS
-- [x] SNS
-- [x] Bucket notifications
-- [x] Queue filters
-- [x] Make function linkable
-- [x] Improvements to dev mode (size limit, streaming)
-- [x] Improvements for `Router`
-- [x] Allow to directly change Pulumi properties that Stelvio doesn’t support
-
 ### v 0.8.0
 
 - [ ] AppSync
@@ -52,6 +39,19 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+
+### v 0.7.0
+
+- [x] Cron (using EventBridge)
+- [x] SES
+- [x] SQS
+- [x] SNS
+- [x] Bucket notifications
+- [x] Queue filters
+- [x] Make function linkable
+- [x] Improvements to dev mode (size limit, streaming)
+- [x] Improvements for `Router`
+- [x] Allow to directly change Pulumi properties that Stelvio doesn’t support
 
 ### v 0.6.0 
 
