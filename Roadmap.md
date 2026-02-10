@@ -1,9 +1,11 @@
 ### v 0.8.0
 
-- [ ] AppSync
-- [ ] Cognito
-- [ ] Improvements for `StaticWebsite`
 - [ ] Integration tests (in addition to existing unit tests)
+- [ ] Stelvio components to Pulumi's ComponentResource
+- [ ] Tagging
+- [ ] AppSync
+- [ ] Improvements for `StaticWebsite`
+- [ ] Cognito
 
 ### v 0.9.0
 
