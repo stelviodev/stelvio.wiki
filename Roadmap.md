@@ -4,7 +4,6 @@
 - [ ] Stelvio components to Pulumi's ComponentResource
 - [ ] Tagging
 - [ ] AppSync
-- [ ] Improvements for `StaticWebsite`
 - [ ] Cognito
 
 ### v 0.9.0
@@ -14,6 +13,7 @@
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
 - [ ] Aurora - serverless postgres/mysql
+- [ ] Improvements for `StaticWebsite`
 
 ### v 0.10.0
 - [ ] Step functions
