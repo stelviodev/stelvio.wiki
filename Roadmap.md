@@ -5,6 +5,7 @@
 - [ ] Tagging
 - [ ] AppSync
 - [ ] Cognito
+- [ ] stlv -> stelvio
 
 ### v 0.9.0
 
