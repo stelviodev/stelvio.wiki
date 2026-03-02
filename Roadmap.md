@@ -1,7 +1,7 @@
 ### v 0.8.0
 
 - [x] Integration tests (in addition to existing unit tests)
-- [ ] Stelvio components to Pulumi's ComponentResource
+- [x] Stelvio components to Pulumi's ComponentResource
 - [ ] Tagging
 - [ ] CLI improvements
 - [ ] AppSync
