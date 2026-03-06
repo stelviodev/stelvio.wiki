@@ -36,7 +36,6 @@
 From here it's quite open and might change according to feedback.
 
 ### v later
-- [ ] RDS
 - [ ] ECS
 - [ ] Secrets Manager / Parameter Store
 - [ ] DocumentDB? 
