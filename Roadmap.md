@@ -2,7 +2,7 @@
 
 - [x] Integration tests (in addition to existing unit tests)
 - [x] Stelvio components to Pulumi's ComponentResource
-- [ ] Tagging
+- [x] Tagging
 - [ ] CLI improvements
 - [ ] AppSync
 - [ ] Cognito
@@ -15,6 +15,7 @@
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
 - [ ] Aurora - serverless postgres/mysql
+- [ ] RDS
 - [ ] Improvements for `StaticWebsite`
 
 ### v 0.10.0
