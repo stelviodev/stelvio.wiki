@@ -4,7 +4,7 @@
 - [x] Stelvio components to Pulumi's ComponentResource
 - [x] Tagging
 - [ ] CLI improvements
-- [ ] AppSync
+- [x] AppSync
 - [ ] Cognito
 - [ ] stlv -> stelvio
 
