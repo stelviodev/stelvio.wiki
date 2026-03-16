@@ -1,15 +1,10 @@
-### v 0.8.0
 
-- [x] Integration tests (in addition to existing unit tests)
-- [x] Stelvio components to Pulumi's ComponentResource
-- [x] Tagging
-- [ ] CLI improvements
-- [x] AppSync
-- [ ] Cognito
-- [ ] stlv -> stelvio
 
 ### v 0.9.0
 
+- [ ] Cognito
+- [ ] stlv -> stelvio
+- [ ] CLI improvements
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
@@ -43,6 +38,14 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+
+### v 0.8.0
+
+- [x] Integration tests (in addition to existing unit tests)
+- [x] Stelvio components to Pulumi's ComponentResource
+- [x] Tagging
+- [x] AppSync
+
 
 ### v 0.7.0
 
