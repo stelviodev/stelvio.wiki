@@ -5,6 +5,7 @@
 - [ ] Cognito
 - [ ] stlv -> stelvio
 - [ ] CLI improvements
+- [ ] API Gateway v2 - HTTP API
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
