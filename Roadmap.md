@@ -10,6 +10,7 @@
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
 - [ ] Step functions
+- [ ] Secrets Manager / Parameter Store
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
@@ -33,7 +34,6 @@ From here it's quite open and might change according to feedback.
 
 ### v later
 - [ ] ECS
-- [ ] Secrets Manager / Parameter Store
 - [ ] DocumentDB? 
 
 
