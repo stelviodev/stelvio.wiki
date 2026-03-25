@@ -5,6 +5,8 @@
 - [ ] Cognito
 - [ ] stlv -> stelvio
 - [ ] CLI improvements
+
+### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
 - [ ] VPC PoC
   - [ ] component 
@@ -13,8 +15,6 @@
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
 - [ ] Improvements for `StaticWebsite`
-
-### v 0.10.0
 - [ ] Step functions
 - [ ] Console POC - parallel
 - [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
