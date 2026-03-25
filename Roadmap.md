@@ -11,6 +11,9 @@
 - [ ] API Gateway v2 - HTTP API
 - [ ] Step functions
 - [ ] Secrets Manager / Parameter Store
+
+### v 0.11.0
+
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
