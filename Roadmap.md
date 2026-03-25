@@ -9,6 +9,7 @@
 
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
+- [ ] Step functions
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
@@ -16,12 +17,10 @@
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
 - [ ] Improvements for `StaticWebsite`
-- [ ] Step functions
 - [ ] Console POC - parallel
 - [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Live lambda (ready) - parallel
 - [ ] Bedrock/Batch - parallel
-- [ ] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
 - [ ] Console (ready)
   - [ ] Push to deploy (incl. Secrets Mgmnt)
