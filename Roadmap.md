@@ -3,8 +3,9 @@
 ### v 0.9.0
 
 - [ ] Cognito
-- [ ] stlv -> stelvio
+- [ ] `stelvio` command added in addition to `stlv`
 - [ ] CLI improvements
+- [ ] CLI inits git repo
 
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
