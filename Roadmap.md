@@ -18,26 +18,27 @@
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
+- [ ] Improvements for `StaticWebsite`
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
-- [ ] Improvements for `StaticWebsite`
-- [ ] Console POC - parallel
-- [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
-- [ ] Live lambda (ready) - parallel
-- [ ] Bedrock/Batch - parallel
+- [ ] DocumentDB
 - [ ] API Gateway - Websocket API
-- [ ] Console (ready)
-  - [ ] Push to deploy (incl. Secrets Mgmnt)
-  - [ ] Observability / Monitoring / CloudWatch
+- [ ] ECS
+
 
 ### v1.0.0
 - ???
 
 From here it's quite open and might change according to feedback.
 
-### v later
-- [ ] ECS
-- [ ] DocumentDB? 
+### ideas
+
+- [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
+- [ ] Console POC - parallel
+- [ ] Console (ready)
+  - [ ] Push to deploy (incl. Secrets Mgmnt)
+  - [ ] Observability / Monitoring / CloudWatch
+- [ ] Bedrock/Batch - parallel
 
 
 
