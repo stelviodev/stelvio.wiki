@@ -22,6 +22,8 @@
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
 - [ ] DocumentDB
+- [ ] Redis
+- [ ] OpenSearch
 
 ### v 0.12.0
 
