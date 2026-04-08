@@ -2,7 +2,7 @@
 
 ### v 0.9.0
 
-- [ ] Cognito
+- [x] Cognito
 - [x] `stelvio` command added in addition to `stlv`
 - [ ] CLI improvements
 - [x] CLI inits git repo
