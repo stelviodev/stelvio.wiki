@@ -9,7 +9,7 @@
 
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
-- [ ] Websocket API
+- [ ] API Gateway - Websocket API
 - [ ] Step functions
 - [ ] Secrets Manager / Parameter Store
 
@@ -23,7 +23,6 @@
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
 - [ ] DocumentDB
-- [ ] API Gateway - Websocket API
 - [ ] ECS
 
 
