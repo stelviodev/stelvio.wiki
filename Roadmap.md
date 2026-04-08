@@ -19,11 +19,18 @@
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
-- [ ] Improvements for `StaticWebsite`
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
 - [ ] DocumentDB
+
+### v 0.12.0
+
 - [ ] ECS
+
+### v 0.13.0
+
+- [ ] Improvements for `StaticWebsite`
+- [ ] Framework Specific Components (like FastAPI, Django, FastMCP, ...)
 
 
 ### v1.0.0
