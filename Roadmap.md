@@ -9,6 +9,7 @@
 
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
+- [ ] Websocket API
 - [ ] Step functions
 - [ ] Secrets Manager / Parameter Store
 
