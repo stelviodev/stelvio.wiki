@@ -4,7 +4,7 @@
 
 - [x] Cognito
 - [x] `stelvio` command added in addition to `stlv`
-- [ ] CLI improvements
+- [x] CLI improvements
 - [x] CLI inits git repo
 
 ### v 0.10.0
