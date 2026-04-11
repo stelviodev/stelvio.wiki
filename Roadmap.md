@@ -1,12 +1,3 @@
-
-
-### v 0.9.0
-
-- [x] Cognito
-- [x] `stelvio` command added in addition to `stlv`
-- [x] CLI improvements
-- [x] CLI inits git repo
-
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
@@ -52,6 +43,13 @@ From here it's quite open and might change according to feedback.
 
 
 ## Previous versions
+
+### v 0.9.0
+
+- [x] Cognito
+- [x] `stelvio` command added in addition to `stlv`
+- [x] CLI improvements
+- [x] CLI inits git repo
 
 ### v 0.8.0
 
