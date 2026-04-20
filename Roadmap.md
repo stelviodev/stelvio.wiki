@@ -23,24 +23,12 @@
 ### v 0.13.0
 
 - [ ] Improvements for `StaticWebsite`
-- [ ] Framework Specific Components (like FastAPI, Django, FastMCP, ...)
+- [ ] Framework Specific Components (DjangoApp, FastAPIApp, FastMCPApp, ...)
 
+### Ideas
 
-### v1.0.0
-- ???
-
-From here it's quite open and might change according to feedback.
-
-### ideas
-
-- [ ] TUI - parallel (resource tree, resource detail, live log streaming, recent log history)
-- [ ] Console POC - parallel
-- [ ] Console (ready)
-  - [ ] Push to deploy (incl. Secrets Mgmnt)
-  - [ ] Observability / Monitoring / CloudWatch
-- [ ] Bedrock/Batch - parallel
-
-
+- [ ] TUI (resource tree, resource detail, live log streaming, recent log history)
+- [ ] Bedrock/Batch
 
 ## Previous versions
 
