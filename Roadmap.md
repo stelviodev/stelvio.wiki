@@ -1,18 +1,20 @@
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
-- [ ] Step functions
-- [ ] Secrets Manager / Parameter Store
-
-### v 0.11.0
-
+- [ ] Customization
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
+- [ ] DocumentDB
+
+
+### v 0.11.0
+
+- [ ] Step functions
+- [ ] Secrets Manager / Parameter Store
 - [ ] Aurora - serverless postgres/mysql
 - [ ] RDS
-- [ ] DocumentDB
 - [ ] Redis
 - [ ] OpenSearch
 
