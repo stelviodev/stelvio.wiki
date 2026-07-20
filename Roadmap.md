@@ -2,30 +2,36 @@
 - [ ] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
 - [x] Customization
-- [ ] VPC PoC
-  - [ ] component 
-  - [ ] update existing components so they can be put to vpc
-  - [ ] bastion and tunnel so we can connect to vpc from local
+- [x] VPC component 
 - [ ] DocumentDB
-
 
 ### v 0.11.0
 
+- [ ] VPC 
+  - [ ] update existing components so they can be put to vpc
+  - [ ] bastion and tunnel so we can connect to vpc from local
 - [ ] Step functions
-- [ ] Secrets Manager / Parameter Store
-- [ ] Aurora - serverless postgres/mysql
-- [ ] RDS
-- [ ] Redis
-- [ ] OpenSearch
 
 ### v 0.12.0
 
-- [ ] ECS
+- [ ] Aurora - serverless postgres/mysql
+- [ ] RDS
 
-### v 0.13.0
+### v 0.13
+
+- [ ] Framework Specific Components (DjangoApp, FastAPIApp, FlaskApp, FastMCPApp, ...)
+
+### v 0.14.0
+
+- [ ] ECS
+- [ ] Secrets Manager / Parameter Store
+- [ ] Redis
+- [ ] OpenSearch
+
+### v 0.15.0
 
 - [ ] Improvements for `StaticWebsite`
-- [ ] Framework Specific Components (DjangoApp, FastAPIApp, FastMCPApp, ...)
+
 
 ### Ideas
 
