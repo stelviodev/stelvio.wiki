@@ -1,7 +1,7 @@
 ### v 0.10.0
 - [ ] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
-- [ ] Customization
+- [x] Customization
 - [ ] VPC PoC
   - [ ] component 
   - [ ] update existing components so they can be put to vpc
