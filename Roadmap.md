@@ -38,6 +38,7 @@
 
 - [ ] TUI (resource tree, resource detail, live log streaming, recent log history)
 - [ ] Bedrock/Batch
+- [ ] Planetscale, Turso
 
 ## Previous versions
 
