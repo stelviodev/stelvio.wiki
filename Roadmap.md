@@ -1,9 +1,10 @@
 ### v 0.10.0
-- [ ] API Gateway v2 - HTTP API
+- [x] API Gateway v2 - HTTP API
 - [ ] API Gateway - Websocket API
 - [x] Customization
 - [x] VPC component 
 - [ ] DocumentDB
+- [ ] misc improvements
 
 ### v 0.11.0
 
