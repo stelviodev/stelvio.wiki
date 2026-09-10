@@ -1,9 +1,3 @@
-### v 0.10.0
-- [x] API Gateway v2 - HTTP API
-- [ ] API Gateway - Websocket API
-- [x] Customization
-- [x] VPC component 
-- [ ] misc improvements
 
 ### v 0.11.0
 
@@ -43,6 +37,13 @@
 - [ ] Hooks/Signals 
 
 ## Previous versions
+
+### v 0.10.0
+- [x] API Gateway v2 - HTTP API
+- [x] API Gateway - Websocket API
+- [x] Customization
+- [x] VPC component 
+- [x] misc improvements
 
 ### v 0.9.0
 
