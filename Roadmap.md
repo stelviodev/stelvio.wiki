@@ -16,6 +16,7 @@
 ### v 0.13
 
 - [ ] Framework Specific Components (DjangoApp, FastAPIApp, FlaskApp, FastMCPApp, ...)
+- [ ] Local cloud-enabled apps / hooks 
 
 ### v 0.14.0
 
