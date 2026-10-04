@@ -1,6 +1,7 @@
 ### v 0.10.1
 
 - [ ] several bug fixes, and refactorings
+- [x] vpc in functions
 
 ### v 0.11.0
 
