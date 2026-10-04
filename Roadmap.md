@@ -1,3 +1,6 @@
+### v 0.10.1
+
+- [ ] several bug fixes, and refactorings
 
 ### v 0.11.0
 
