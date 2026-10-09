@@ -1,8 +1,3 @@
-### v 0.10.1
-
-- [x] several bug fixes, and refactorings
-- [x] vpc in functions
-
 ### v 0.11.0
 
 - [ ] DocumentDB
@@ -42,6 +37,11 @@
 - [ ] Hooks/Signals 
 
 ## Previous versions
+
+### v 0.10.1
+
+- [x] several bug fixes, and refactorings
+- [x] vpc in functions
 
 ### v 0.10.0
 - [x] API Gateway v2 - HTTP API
