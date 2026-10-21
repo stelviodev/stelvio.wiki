@@ -1,6 +1,6 @@
 ### v 0.11.0
 
-- [ ] DocumentDB
+- [x] DocumentDB
 - [ ] VPC 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
