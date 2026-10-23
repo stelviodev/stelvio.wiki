@@ -4,7 +4,8 @@
 - [ ] VPC 
   - [ ] update existing components so they can be put to vpc
   - [ ] bastion and tunnel so we can connect to vpc from local
-- [ ] Step functions
+- [ ] Step Functions
+- [ ] Durable Functions
 - [ ] component instances shared between envs
 
 ### v 0.12.0
